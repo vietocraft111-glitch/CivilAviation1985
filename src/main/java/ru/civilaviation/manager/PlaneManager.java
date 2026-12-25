@@ -5,13 +5,19 @@ import com.google.gson.GsonBuilder;
 import com.google.gson.reflect.TypeToken;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
-import org.bukkit.*;
+import org.bukkit.Bukkit;
+import org.bukkit.Input;
+import org.bukkit.Location;
+import org.bukkit.Particle;
+import org.bukkit.Sound;
+import org.bukkit.World;
 import org.bukkit.entity.ArmorStand;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.potion.PotionEffect;
 import org.bukkit.potion.PotionEffectType;
+import org.joml.Quaternionf;
 import org.joml.Vector3f;
 import ru.civilaviation.CivilAviationPlugin;
 import ru.civilaviation.entity.PlaneInstance;
@@ -27,13 +33,18 @@ import java.lang.reflect.Type;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
 
-/** Главный менеджер полётов: разгон по ВПП, подъёмная сила, крен, тангаж, шасси, звуки и пассажиры. */
 public final class PlaneManager {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private final CivilAviationPlugin plugin;
-
     private final Map<UUID, PlaneInstance> planes = new LinkedHashMap<>();
     private final Map<UUID, UUID> entityToPlane = new HashMap<>();
     private final Map<UUID, UUID> playerToPlane = new HashMap<>();
@@ -43,7 +54,9 @@ public final class PlaneManager {
         this.plugin = plugin;
     }
 
-    public Collection<PlaneInstance> allPlanes() { return Collections.unmodifiableCollection(planes.values()); }
+    public Collection<PlaneInstance> allPlanes() {
+        return Collections.unmodifiableCollection(planes.values());
+    }
 
     public PlaneInstance findByEntity(Entity entity) {
         if (entity == null) return null;
@@ -51,7 +64,11 @@ public final class PlaneManager {
         if (pid != null) return planes.get(pid);
         String raw = entity.getPersistentDataContainer().get(PlaneItems.key(plugin, "plane_entity"), PersistentDataType.STRING);
         if (raw == null) return null;
-        try { return planes.get(UUID.fromString(raw)); } catch (IllegalArgumentException ignored) { return null; }
+        try {
+            return planes.get(UUID.fromString(raw));
+        } catch (IllegalArgumentException ignored) {
+            return null;
+        }
     }
 
     public PlaneInstance findByPlayer(Player player) {
@@ -65,20 +82,23 @@ public final class PlaneManager {
         double bestSq = maxDist * maxDist;
         for (PlaneInstance p : planes.values()) {
             if (p.world == null || !p.world.equals(loc.getWorld())) continue;
-            double dx = p.x - loc.getX(), dy = p.y - loc.getY(), dz = p.z - loc.getZ();
+            double dx = p.x - loc.getX();
+            double dy = p.y - loc.getY();
+            double dz = p.z - loc.getZ();
             double dSq = dx * dx + dy * dy + dz * dz;
-            if (dSq < bestSq) { bestSq = dSq; best = p; }
+            if (dSq < bestSq) {
+                bestSq = dSq;
+                best = p;
+            }
         }
         return best;
     }
 
     public PlaneInstance spawnPlane(String typeId, Location loc, float yaw, UUID ownerUuid, String ownerName) {
-        int maxTotal = plugin.getConfig().getInt("settings.max-planes-total", 20);
-        if (planes.size() >= maxTotal) return null;
+        if (planes.size() >= plugin.getConfig().getInt("settings.max-planes-total", 20)) return null;
         PlaneSpec spec = plugin.spec(typeId);
         PlaneModel model = plugin.model(typeId);
         if (spec == null || model == null || loc.getWorld() == null) return null;
-
         PlaneInstance plane = new PlaneInstance(UUID.randomUUID(), spec, model, loc.getWorld(),
                 loc.getX(), loc.getY(), loc.getZ(), yaw, ownerUuid, ownerName);
         registerAndSpawn(plane);
@@ -115,7 +135,6 @@ public final class PlaneManager {
         if (p.hitbox != null) entityToPlane.remove(p.hitbox.getUniqueId());
     }
 
-    /** Посадка в самолёт: первый игрок становится КВС (пилотом), остальные садятся в салон. */
     public boolean board(Player player, PlaneInstance p) {
         if (findByPlayer(player) != null) return false;
         if (!p.spawned || p.pilotSeat == null || !p.pilotSeat.isValid()) {
@@ -123,7 +142,6 @@ public final class PlaneManager {
             indexEntities(p);
         }
 
-        // Проверяем свободное кресло пилота
         if (p.pilotUuid == null || Bukkit.getPlayer(p.pilotUuid) == null) {
             p.pilotUuid = player.getUniqueId();
             playerToPlane.put(player.getUniqueId(), p.id);
@@ -134,7 +152,6 @@ public final class PlaneManager {
             return true;
         }
 
-        // Ищем свободное пассажирское кресло в салоне
         for (int i = 0; i < p.passengerSeats.size(); i++) {
             UUID cur = p.passengerUuids.get(i);
             if (cur == null || Bukkit.getPlayer(cur) == null) {
@@ -144,7 +161,6 @@ public final class PlaneManager {
                 playerToPlane.put(player.getUniqueId(), p.id);
                 seat.addPassenger(player);
                 player.sendMessage("§b[" + p.spec.displayName() + "] §fВы заняли пассажирское место №" + (i + 1) + ". Приятного полёта!");
-                p.world.playSound(new Location(p.world, p.x, p.y + 1.5, p.z), Sound.BLOCK_IRON_DOOR_CLOSE, 0.7f, 1.0f);
                 return true;
             }
         }
@@ -174,7 +190,7 @@ public final class PlaneManager {
         if (player.isOnline() && !player.isDead() && p.world != null) {
             if (p.airborne && plugin.getConfig().getBoolean("settings.parachute-on-midair-exit", true)) {
                 player.addPotionEffect(new PotionEffect(PotionEffectType.SLOW_FALLING, 300, 0, false, true));
-                player.sendMessage("§eВы покинули борт в воздухе — раскрыт парашют (плавное падение)!");
+                player.sendMessage("§eВы покинули борт в воздухе — раскрыт парашют!");
             } else {
                 Vector3f side = FlightMath.rotY(p.yaw).transform(new Vector3f(p.model.hitboxWidth() * 0.55f + 0.8f, 0.3f, 0f));
                 Location exit = new Location(p.world, p.x + side.x, p.y + side.y, p.z + side.z,
@@ -200,12 +216,14 @@ public final class PlaneManager {
     public void removePlane(PlaneInstance p) {
         if (p.pilotUuid != null) {
             Player pl = Bukkit.getPlayer(p.pilotUuid);
-            if (pl != null) disembark(pl); else playerToPlane.remove(p.pilotUuid);
+            if (pl != null) disembark(pl);
+            else playerToPlane.remove(p.pilotUuid);
         }
         for (UUID u : List.copyOf(p.passengerUuids)) {
             if (u == null) continue;
             Player pl = Bukkit.getPlayer(u);
-            if (pl != null) disembark(pl); else playerToPlane.remove(u);
+            if (pl != null) disembark(pl);
+            else playerToPlane.remove(u);
         }
         unindexEntities(p);
         p.removeEntities();
@@ -252,7 +270,6 @@ public final class PlaneManager {
         }
     }
 
-    /** Главный цикл аэродинамики, полёта, вращения винтов, звуков и инверсионного следа. */
     public void tick() {
         tickCounter++;
         boolean useFuel = plugin.getConfig().getBoolean("settings.use-fuel", true);
@@ -261,22 +278,23 @@ public final class PlaneManager {
         int maxAlt = plugin.getConfig().getInt("settings.max-altitude", 290);
 
         for (PlaneInstance p : List.copyOf(planes.values())) {
-            if (p.world == null) { p.world = Bukkit.getWorld(p.worldName); if (p.world == null) continue; }
+            if (p.world == null) {
+                p.world = Bukkit.getWorld(p.worldName);
+                if (p.world == null) continue;
+            }
             if (!p.spawned || !p.world.isChunkLoaded((int) Math.floor(p.x) >> 4, (int) Math.floor(p.z) >> 4)) continue;
 
             Player pilot = null;
             if (p.pilotUuid != null) {
                 pilot = Bukkit.getPlayer(p.pilotUuid);
-                boolean seated = pilot != null && pilot.isOnline() && !pilot.isDead()
-                        && p.pilotSeat != null && p.pilotSeat.isValid() && p.pilotSeat.getPassengers().contains(pilot);
-                if (!seated) {
+                if (pilot == null || !pilot.isOnline() || pilot.isDead()
+                        || p.pilotSeat == null || !p.pilotSeat.isValid() || !p.pilotSeat.getPassengers().contains(pilot)) {
                     playerToPlane.remove(p.pilotUuid);
                     p.pilotUuid = null;
                     pilot = null;
                 }
             }
 
-            // Очистка отключившихся пассажиров
             for (int i = 0; i < p.passengerUuids.size(); i++) {
                 UUID u = p.passengerUuids.get(i);
                 if (u == null) continue;
@@ -293,27 +311,20 @@ public final class PlaneManager {
 
             if (pilot != null) {
                 Input in = pilot.getCurrentInput();
-
-                // РУД: W — добавить газ, S — сбавить газ / тормоз на ВПП
                 if (hasFuel && in.isForward()) {
                     p.throttle = Math.min(1.0, p.throttle + 0.025);
                 } else if (in.isBackward()) {
                     p.throttle = Math.max(0.0, p.throttle - 0.035);
-                    if (!p.airborne && p.throttle <= 0.05) {
-                        p.speed = Math.max(0.0, p.speed - 0.022); // колёсный тормоз на ВПП
-                    }
+                    if (!p.airborne && p.throttle <= 0.05) p.speed = Math.max(0.0, p.speed - 0.022);
                 }
 
-                // Поворот и крен (A / D)
                 float targetRoll = 0f;
                 if (in.isLeft()) {
-                    float turnMult = p.airborne ? 1.0f : (float) Math.min(1.0, p.speed * 3.0);
-                    p.yaw -= (float) p.spec.turnRate() * turnMult;
+                    p.yaw -= (float) p.spec.turnRate() * (p.airborne ? 1.0f : (float) Math.min(1.0, p.speed * 3.0));
                     if (p.airborne) targetRoll = -24f;
                     changed = true;
                 } else if (in.isRight()) {
-                    float turnMult = p.airborne ? 1.0f : (float) Math.min(1.0, p.speed * 3.0);
-                    p.yaw += (float) p.spec.turnRate() * turnMult;
+                    p.yaw += (float) p.spec.turnRate() * (p.airborne ? 1.0f : (float) Math.min(1.0, p.speed * 3.0));
                     if (p.airborne) targetRoll = 24f;
                     changed = true;
                 }
@@ -322,68 +333,46 @@ public final class PlaneManager {
                     changed = true;
                 }
 
-                // Тангаж (SPACE = нос вверх / набор высоты, CTRL = нос вниз / снижение)
                 float targetPitch = 0f;
                 if (p.speed >= p.spec.takeoffSpeed() * 0.85) {
-                    if (in.isJump()) {
-                        targetPitch = -22f; // нос вверх! (отрицательный pitch = вверх)
-                    } else if (in.isSprint()) {
-                        targetPitch = p.airborne ? 18f : 0f; // нос вниз (снижение)
-                    } else if (p.airborne) {
-                        // Небольшое автовыравнивание горизонта в полёте
-                        targetPitch = 0f;
-                    }
+                    if (in.isJump()) targetPitch = -22f;
+                    else if (in.isSprint()) targetPitch = p.airborne ? 18f : 0f;
                 }
                 if (Math.abs(targetPitch - p.pitch) > 0.2f) {
                     p.pitch += (targetPitch - p.pitch) * 0.14f;
                     changed = true;
                 }
             } else {
-                // Без пилота тяга плавно падает
                 p.throttle = Math.max(0.0, p.throttle - 0.02);
                 p.roll *= 0.88f;
                 p.pitch *= 0.90f;
             }
 
-            // Ускорение / аэродинамическое сопротивление
             double maxSpd = p.spec.cruiseSpeed() * (p.gearDown ? 0.82 : 1.0);
             double targetSpd = hasFuel ? (maxSpd * p.throttle) : 0.0;
-            if (p.speed < targetSpd) {
-                p.speed = Math.min(targetSpd, p.speed + p.spec.accel());
-            } else {
-                double drag = p.airborne ? 0.006 : 0.010;
-                p.speed = Math.max(targetSpd, p.speed - drag);
-            }
+            if (p.speed < targetSpd) p.speed = Math.min(targetSpd, p.speed + p.spec.accel());
+            else p.speed = Math.max(targetSpd, p.speed - (p.airborne ? 0.006 : 0.010));
 
             if (useFuel && hasFuel && p.throttle > 0.02) {
                 p.fuel = Math.max(0.0, p.fuel - p.spec.fuelBurnPerTick() * (0.2 + 0.8 * p.throttle));
             }
-
-            // Вращение пропеллеров (Ан-24РВ)
             if (p.spec.isProp() && (p.throttle > 0.02 || p.speed > 0.02)) {
                 p.propAngle = (p.propAngle + (float) (18.0 + p.throttle * 42.0)) % 360f;
                 changed = true;
             }
 
-            // Перемещение в 3D-пространстве
             double groundY = FlightMath.findGroundY(p.world, p.x, p.y, p.z, 1.1);
             boolean onGround = !Double.isNaN(groundY) && p.y <= groundY + 0.25;
-
             if (p.speed > 0.004 || !onGround) {
                 Vector3f fwd = p.forwardDirection();
                 double nx = p.x + fwd.x * p.speed;
                 double nz = p.z + fwd.z * p.speed;
                 double ny = p.y + fwd.y * p.speed;
-
-                // Гравитация при недостаточной скорости (сваливание / плавное планирование)
-                if (!onGround && p.speed < p.spec.takeoffSpeed() * 0.78) {
-                    ny -= 0.14;
-                }
+                if (!onGround && p.speed < p.spec.takeoffSpeed() * 0.78) ny -= 0.14;
                 if (ny > maxAlt) ny = maxAlt;
 
                 double nextGround = FlightMath.findGroundY(p.world, nx, ny, nz, 1.2);
                 if (!Double.isNaN(nextGround) && ny <= nextGround + 0.08) {
-                    // Касание ВПП / земли
                     if (p.airborne) {
                         p.airborne = false;
                         p.pitch = 0f;
@@ -396,83 +385,66 @@ public final class PlaneManager {
                             if (pilot != null) pilot.sendMessage("§cЖёсткая посадка на брюхо без шасси! (-45 HP)");
                         }
                     }
-                    p.x = nx; p.y = nextGround; p.z = nz;
+                    p.x = nx;
+                    p.y = nextGround;
+                    p.z = nz;
+                } else if (!p.world.getBlockAt((int) Math.floor(nx), (int) Math.floor(ny + 1.5), (int) Math.floor(nz)).isPassable()) {
+                    p.speed *= 0.2;
+                    p.throttle = 0;
+                    p.world.playSound(new Location(p.world, p.x, p.y + 1.5, p.z), Sound.BLOCK_ANVIL_PLACE, 0.9f, 0.6f);
                 } else {
-                    // Проверяем, нет ли впереди сплошной стены (только на земле/малой высоте)
-                    if (!p.world.getBlockAt((int) Math.floor(nx), (int) Math.floor(ny + 1.5), (int) Math.floor(nz)).isPassable()) {
-                        p.speed *= 0.2;
-                        p.throttle = 0;
-                        p.world.playSound(new Location(p.world, p.x, p.y + 1.5, p.z), Sound.BLOCK_ANVIL_PLACE, 0.9f, 0.6f);
-                    } else {
-                        p.x = nx; p.y = ny; p.z = nz;
-                        p.airborne = Double.isNaN(nextGround) || (ny > nextGround + 0.45);
-                    }
+                    p.x = nx;
+                    p.y = ny;
+                    p.z = nz;
+                    p.airborne = Double.isNaN(nextGround) || (ny > nextGround + 0.45);
                 }
                 changed = true;
             }
 
             if (changed) p.updateTransforms(true);
 
-            // Дым турбин и инверсионный след на высоте
             if (tickCounter % 3 == 0 && (p.throttle > 0.15 || p.speed > 0.25)) {
                 Quaternionf rot = p.bodyRotation();
                 boolean contrail = p.airborne && p.y >= contrailAlt;
                 for (Vector3f ex : p.model.exhausts()) {
                     Vector3f w = rot.transform(new Vector3f(ex));
                     Location exLoc = new Location(p.world, p.x + w.x, p.y + w.y, p.z + w.z);
-                    if (contrail) {
-                        p.world.spawnParticle(Particle.CLOUD, exLoc, 2, 0.15, 0.15, 0.15, 0.01);
-                    } else if (!p.spec.isProp()) {
-                        p.world.spawnParticle(Particle.SMOKE, exLoc, 1, 0.1, 0.1, 0.1, 0.01);
-                    }
+                    if (contrail) p.world.spawnParticle(Particle.CLOUD, exLoc, 2, 0.15, 0.15, 0.15, 0.01);
+                    else if (!p.spec.isProp()) p.world.spawnParticle(Particle.SMOKE, exLoc, 1, 0.1, 0.1, 0.1, 0.01);
                 }
             }
 
-            // Звуки турбин / винтов
-            if (playSounds && hasFuel && (p.throttle > 0.08 || p.speed > 0.10)) {
+            if (playSounds && hasFuel && (p.throttle > 0.08 || p.speed > 0.10) && tickCounter % 5 == 0) {
                 Location loc = new Location(p.world, p.x, p.y + 1.5, p.z);
                 float thr = (float) p.throttle;
                 if (p.spec.isProp()) {
-                    if (tickCounter % 5 == 0) {
-                        p.world.playSound(loc, Sound.BLOCK_NOTE_BLOCK_BASS, 0.35f + thr * 0.25f, 0.60f + thr * 0.55f);
-                    }
+                    p.world.playSound(loc, Sound.BLOCK_NOTE_BLOCK_BASS, 0.35f + thr * 0.25f, 0.60f + thr * 0.55f);
                 } else {
-                    if (tickCounter % 5 == 0) {
-                        p.world.playSound(loc, Sound.BLOCK_BLASTFURNACE_FIRE_CRACKLE, 0.32f + thr * 0.30f, 1.05f + thr * 0.75f);
-                        p.world.playSound(loc, Sound.BLOCK_NOTE_BLOCK_DIDGERIDOO, 0.18f + thr * 0.18f, 0.90f + thr * 0.60f);
-                    }
+                    p.world.playSound(loc, Sound.BLOCK_BLASTFURNACE_FIRE_CRACKLE, 0.32f + thr * 0.30f, 1.05f + thr * 0.75f);
                 }
             }
 
             if (pilot != null && tickCounter % 3 == 0) {
-                sendHud(pilot, p);
+                int kmh = (int) Math.round(p.speed * 20.0 * 3.6 * 4.5);
+                int thr = (int) Math.round(p.throttle * 100.0);
+                boolean stall = p.airborne && p.speed < p.spec.takeoffSpeed() * 0.78;
+                String warn = stall ? " | СВАЛИВАНИЕ!" : (p.fuel <= 0.01 ? " | НЕТ ТОПЛ.!" : "");
+                pilot.sendActionBar(Component.text(p.spec.displayName() + " ", NamedTextColor.AQUA)
+                        .append(Component.text("РУД:" + thr + "% ", NamedTextColor.YELLOW))
+                        .append(Component.text(kmh + " км/ч ", stall ? NamedTextColor.RED : NamedTextColor.GREEN))
+                        .append(Component.text("H:" + (int) Math.round(p.y) + "м ", NamedTextColor.WHITE))
+                        .append(Component.text("| Шасси:" + (p.gearDown ? "ВЫП" : "УБР")
+                                + " | Пасс:" + p.occupiedPassengerCount() + "/" + p.model.passengerSeats().size()
+                                + " | Топл:" + (int) Math.round(p.fuel) + "%" + warn,
+                                warn.isEmpty() ? NamedTextColor.GRAY : NamedTextColor.RED)));
             }
         }
-    }
-
-    private void sendHud(Player pilot, PlaneInstance p) {
-        int kmh = (int) Math.round(p.speed * 20.0 * 3.6 * 4.5);
-        int alt = (int) Math.round(p.y);
-        int thr = (int) Math.round(p.throttle * 100.0);
-        boolean stall = p.airborne && p.speed < p.spec.takeoffSpeed() * 0.78;
-        String gearStr = p.gearDown ? "Шасси:ВЫП" : "Шасси:УБР";
-        String warn = stall ? " | СВАЛИВАНИЕ!" : (p.fuel <= 0.01 ? " | НЕТ ТОПЛ.!" : "");
-
-        Component hud = Component.text(p.spec.displayName() + " ", NamedTextColor.AQUA)
-                .append(Component.text("РУД:" + thr + "% ", NamedTextColor.YELLOW))
-                .append(Component.text(kmh + " км/ч ", stall ? NamedTextColor.RED : NamedTextColor.GREEN))
-                .append(Component.text("H:" + alt + "м ", NamedTextColor.WHITE))
-                .append(Component.text("| " + gearStr + " | Пасс:" + p.occupiedPassengerCount() + "/" + p.model.passengerSeats().size()
-                        + " | Топл:" + (int) Math.round(p.fuel) + "%" + warn,
-                        warn.isEmpty() ? NamedTextColor.GRAY : NamedTextColor.RED));
-        pilot.sendActionBar(hud);
     }
 
     public void refuel(PlaneInstance p, double amount, boolean isLava) {
         p.fuel = Math.min(p.spec.maxFuel(), p.fuel + amount);
         Location loc = new Location(p.world, p.x, p.y + 1.5, p.z);
         p.world.playSound(loc, isLava ? Sound.ITEM_BUCKET_EMPTY_LAVA : Sound.BLOCK_PISTON_EXTEND, 1.0f, 1.0f);
-        p.world.spawnParticle(isLava ? Particle.FLAME : Particle.SMOKE, loc, 8, 0.4, 0.3, 0.4, 0.02);
     }
 
     public void refreshAll() {
@@ -481,7 +453,8 @@ public final class PlaneManager {
             PlaneSpec ns = plugin.spec(p.spec.id());
             PlaneModel nm = plugin.model(p.spec.id());
             if (ns == null || nm == null) continue;
-            p.spec = ns; p.model = nm;
+            p.spec = ns;
+            p.model = nm;
             if (p.spawned) {
                 unindexEntities(p);
                 p.removeEntities();
@@ -491,16 +464,19 @@ public final class PlaneManager {
         }
     }
 
-    private Path dataFile() { return plugin.getDataFolder().toPath().resolve("planes-data.json"); }
+    private Path dataFile() {
+        return plugin.getDataFolder().toPath().resolve("planes-data.json");
+    }
 
     public void saveAll() {
         try {
             Files.createDirectories(plugin.getDataFolder().toPath());
             List<PlaneInstance.SavedPlane> list = new ArrayList<>();
             for (PlaneInstance p : planes.values()) list.add(p.toSaved());
-            try (Writer w = Files.newBufferedWriter(dataFile(), StandardCharsets.UTF_8)) { GSON.toJson(list, w); }
-        } catch (IOException e) {
-            plugin.getLogger().warning("Ошибка сохранения planes-data.json: " + e.getMessage());
+            try (Writer w = Files.newBufferedWriter(dataFile(), StandardCharsets.UTF_8)) {
+                GSON.toJson(list, w);
+            }
+        } catch (IOException ignored) {
         }
     }
 
@@ -524,9 +500,7 @@ public final class PlaneManager {
                 p.gearDown = sp.gearDown;
                 registerAndSpawn(p);
             }
-            plugin.getLogger().info("Загружено самолётов: " + planes.size());
-        } catch (Exception e) {
-            plugin.getLogger().warning("Ошибка чтения planes-data.json: " + e.getMessage());
+        } catch (Exception ignored) {
         }
     }
 }
