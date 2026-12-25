@@ -1,0 +1,5713 @@
+{
+  "id": "airforce_one",
+  "displayName": "Air Force One (VC-25B)",
+  "faction": "США • Борт №1",
+  "pilotSeat": [
+    0.0,
+    3.62,
+    6.0
+  ],
+  "passengerSeats": [
+    [
+      -0.75,
+      2.45,
+      4.0
+    ],
+    [
+      0.75,
+      2.45,
+      4.0
+    ],
+    [
+      -0.75,
+      2.45,
+      2.0
+    ],
+    [
+      0.75,
+      2.45,
+      2.0
+    ],
+    [
+      -0.75,
+      2.45,
+      0.0
+    ],
+    [
+      0.75,
+      2.45,
+      0.0
+    ],
+    [
+      -0.75,
+      2.45,
+      -2.0
+    ],
+    [
+      0.75,
+      2.45,
+      -2.0
+    ],
+    [
+      -0.75,
+      2.45,
+      -4.0
+    ],
+    [
+      0.75,
+      2.45,
+      -4.0
+    ],
+    [
+      -0.45,
+      3.25,
+      4.0
+    ],
+    [
+      0.45,
+      3.25,
+      4.0
+    ]
+  ],
+  "exhausts": [
+    [
+      3.45,
+      1.48,
+      -0.4
+    ],
+    [
+      -3.45,
+      1.48,
+      -0.4
+    ],
+    [
+      6.35,
+      1.76,
+      -1.9
+    ],
+    [
+      -6.35,
+      1.76,
+      -1.9
+    ]
+  ],
+  "hitboxWidth": 6.2,
+  "hitboxHeight": 4.6,
+  "parts": [
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.45,
+        0.0
+      ],
+      "size": [
+        2.6,
+        1.742,
+        13.2
+      ],
+      "name": "fuse_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.45,
+        0.0
+      ],
+      "size": [
+        1.716,
+        2.64,
+        13.192
+      ],
+      "name": "fuse_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.45,
+        0.0
+      ],
+      "size": [
+        2.21,
+        2.244,
+        13.184
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "fuse_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.724,
+        0.0
+      ],
+      "size": [
+        2.548,
+        0.819,
+        14.356
+      ],
+      "name": "belly_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.724,
+        0.0
+      ],
+      "size": [
+        1.682,
+        1.241,
+        14.348
+      ],
+      "name": "belly_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.724,
+        0.0
+      ],
+      "size": [
+        2.166,
+        1.055,
+        14.34
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "belly_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.42,
+        0.3
+      ],
+      "size": [
+        2.912,
+        0.47,
+        5.544
+      ],
+      "name": "wing_fairing_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.42,
+        0.3
+      ],
+      "size": [
+        1.922,
+        0.713,
+        5.536
+      ],
+      "name": "wing_fairing_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.42,
+        0.3
+      ],
+      "size": [
+        2.475,
+        0.606,
+        5.528
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "wing_fairing_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        1.32,
+        2.265,
+        0.18
+      ],
+      "size": [
+        0.032,
+        0.22,
+        14.968
+      ],
+      "name": "cheatline"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -1.32,
+        2.265,
+        0.18
+      ],
+      "size": [
+        0.032,
+        0.22,
+        14.968
+      ],
+      "name": "cheatline"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -4.24
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_2"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -4.24
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_2"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -3.76
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_3"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -3.76
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_3"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -3.28
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_4"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -3.28
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_4"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -2.8
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_5"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -2.8
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_5"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -2.32
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_6"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -2.32
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_6"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -1.84
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_7"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -1.84
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_7"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -1.36
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_8"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -1.36
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_8"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -0.88
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_9"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -0.88
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_9"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        -0.4
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_10"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        -0.4
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_10"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        0.08
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_11"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        0.08
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_11"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        0.56
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_12"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        0.56
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_12"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        1.04
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_13"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        1.04
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_13"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        1.52
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_14"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        1.52
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_14"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        2.0
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_15"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        2.0
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_15"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        2.48
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_16"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        2.48
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_16"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        2.96
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_17"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        2.96
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_17"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        3.44
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_18"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        3.44
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_18"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.326,
+        2.688,
+        3.92
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_19"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.326,
+        2.688,
+        3.92
+      ],
+      "size": [
+        0.024,
+        0.2,
+        0.18
+      ],
+      "name": "win_19"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        1.321,
+        2.51,
+        5.32
+      ],
+      "size": [
+        0.022,
+        0.66,
+        0.34
+      ],
+      "name": "door_0"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -1.321,
+        2.51,
+        5.32
+      ],
+      "size": [
+        0.022,
+        0.66,
+        0.34
+      ],
+      "name": "door_0"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.334,
+        2.69,
+        5.32
+      ],
+      "size": [
+        0.015,
+        0.14,
+        0.12
+      ],
+      "name": "dwin_0"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.334,
+        2.69,
+        5.32
+      ],
+      "size": [
+        0.015,
+        0.14,
+        0.12
+      ],
+      "name": "dwin_0"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        1.321,
+        2.51,
+        -5.52
+      ],
+      "size": [
+        0.022,
+        0.66,
+        0.34
+      ],
+      "name": "door_1"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -1.321,
+        2.51,
+        -5.52
+      ],
+      "size": [
+        0.022,
+        0.66,
+        0.34
+      ],
+      "name": "door_1"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.334,
+        2.69,
+        -5.52
+      ],
+      "size": [
+        0.015,
+        0.14,
+        0.12
+      ],
+      "name": "dwin_1"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.334,
+        2.69,
+        -5.52
+      ],
+      "size": [
+        0.015,
+        0.14,
+        0.12
+      ],
+      "name": "dwin_1"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.424,
+        6.94
+      ],
+      "size": [
+        2.496,
+        1.655,
+        0.85
+      ],
+      "name": "n0_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.424,
+        6.94
+      ],
+      "size": [
+        1.647,
+        2.508,
+        0.842
+      ],
+      "name": "n0_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.424,
+        6.94
+      ],
+      "size": [
+        2.122,
+        2.132,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "n0_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.721,
+        6.94
+      ],
+      "size": [
+        2.396,
+        0.728,
+        0.85
+      ],
+      "name": "nb0_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.721,
+        6.94
+      ],
+      "size": [
+        1.581,
+        1.104,
+        0.842
+      ],
+      "name": "nb0_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.721,
+        6.94
+      ],
+      "size": [
+        2.037,
+        0.938,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "nb0_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        1.262,
+        2.223,
+        6.94
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns0"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -1.262,
+        2.223,
+        6.94
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns0"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.358,
+        7.552
+      ],
+      "size": [
+        2.288,
+        1.498,
+        0.85
+      ],
+      "name": "n1_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.358,
+        7.552
+      ],
+      "size": [
+        1.51,
+        2.27,
+        0.842
+      ],
+      "name": "n1_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.358,
+        7.552
+      ],
+      "size": [
+        1.945,
+        1.93,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "n1_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.722,
+        7.552
+      ],
+      "size": [
+        2.196,
+        0.659,
+        0.85
+      ],
+      "name": "nb1_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.722,
+        7.552
+      ],
+      "size": [
+        1.45,
+        0.999,
+        0.842
+      ],
+      "name": "nb1_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.722,
+        7.552
+      ],
+      "size": [
+        1.867,
+        0.849,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "nb1_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        1.158,
+        2.176,
+        7.552
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns1"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -1.158,
+        2.176,
+        7.552
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns1"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.265,
+        8.164
+      ],
+      "size": [
+        1.976,
+        1.289,
+        0.85
+      ],
+      "name": "n2_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.265,
+        8.164
+      ],
+      "size": [
+        1.304,
+        1.954,
+        0.842
+      ],
+      "name": "n2_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.265,
+        8.164
+      ],
+      "size": [
+        1.68,
+        1.661,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "n2_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.718,
+        8.164
+      ],
+      "size": [
+        1.897,
+        0.567,
+        0.85
+      ],
+      "name": "nb2_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.718,
+        8.164
+      ],
+      "size": [
+        1.252,
+        0.86,
+        0.842
+      ],
+      "name": "nb2_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.718,
+        8.164
+      ],
+      "size": [
+        1.612,
+        0.731,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "nb2_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        1.002,
+        2.109,
+        8.164
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns2"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -1.002,
+        2.109,
+        8.164
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns2"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.16,
+        8.776
+      ],
+      "size": [
+        1.56,
+        1.011,
+        0.85
+      ],
+      "name": "n3_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.16,
+        8.776
+      ],
+      "size": [
+        1.03,
+        1.531,
+        0.842
+      ],
+      "name": "n3_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.16,
+        8.776
+      ],
+      "size": [
+        1.326,
+        1.302,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "n3_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.731,
+        8.776
+      ],
+      "size": [
+        1.498,
+        0.445,
+        0.85
+      ],
+      "name": "nb3_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.731,
+        8.776
+      ],
+      "size": [
+        0.988,
+        0.674,
+        0.842
+      ],
+      "name": "nb3_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.731,
+        8.776
+      ],
+      "size": [
+        1.273,
+        0.573,
+        0.834
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "nb3_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.794,
+        2.037,
+        8.776
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns3"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.794,
+        2.037,
+        8.776
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.91
+      ],
+      "name": "ns3"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.08,
+        9.32
+      ],
+      "size": [
+        1.092,
+        0.697,
+        0.782
+      ],
+      "name": "n4_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.08,
+        9.32
+      ],
+      "size": [
+        0.721,
+        1.056,
+        0.774
+      ],
+      "name": "n4_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.08,
+        9.32
+      ],
+      "size": [
+        0.928,
+        0.898,
+        0.766
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "n4_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.785,
+        9.32
+      ],
+      "size": [
+        1.048,
+        0.307,
+        0.782
+      ],
+      "name": "nb4_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.785,
+        9.32
+      ],
+      "size": [
+        0.692,
+        0.465,
+        0.774
+      ],
+      "name": "nb4_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.785,
+        9.32
+      ],
+      "size": [
+        0.891,
+        0.395,
+        0.766
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "nb4_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.56,
+        1.996,
+        9.32
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.842
+      ],
+      "name": "ns4"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.56,
+        1.996,
+        9.32
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.842
+      ],
+      "name": "ns4"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.014,
+        9.762
+      ],
+      "size": [
+        0.624,
+        0.383,
+        0.612
+      ],
+      "name": "n5_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.014,
+        9.762
+      ],
+      "size": [
+        0.412,
+        0.581,
+        0.604
+      ],
+      "name": "n5_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.014,
+        9.762
+      ],
+      "size": [
+        0.53,
+        0.494,
+        0.596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "n5_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.852,
+        9.762
+      ],
+      "size": [
+        0.599,
+        0.169,
+        0.612
+      ],
+      "name": "nb5_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.852,
+        9.762
+      ],
+      "size": [
+        0.395,
+        0.256,
+        0.604
+      ],
+      "name": "nb5_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.852,
+        9.762
+      ],
+      "size": [
+        0.509,
+        0.217,
+        0.596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "nb5_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.326,
+        1.968,
+        9.762
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.672
+      ],
+      "name": "ns5"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.326,
+        1.968,
+        9.762
+      ],
+      "size": [
+        0.026,
+        0.16,
+        0.672
+      ],
+      "name": "ns5"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.0,
+        1.98,
+        10.068
+      ],
+      "size": [
+        0.593,
+        0.14,
+        0.05
+      ],
+      "name": "ns_tip"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.268,
+        5.2
+      ],
+      "size": [
+        1.976,
+        1.08,
+        6.2
+      ],
+      "name": "hump_main_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.268,
+        5.2
+      ],
+      "size": [
+        1.304,
+        1.637,
+        6.192
+      ],
+      "name": "hump_main_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.268,
+        5.2
+      ],
+      "size": [
+        1.68,
+        1.391,
+        6.184
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "hump_main_c"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.084,
+        1.25
+      ],
+      "size": [
+        1.768,
+        0.836,
+        2.0
+      ],
+      "rot": [
+        -9.0,
+        0.0,
+        0.0
+      ],
+      "name": "hump_aft1_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.084,
+        1.25
+      ],
+      "size": [
+        1.167,
+        1.267,
+        1.992
+      ],
+      "rot": [
+        -9.0,
+        0.0,
+        0.0
+      ],
+      "name": "hump_aft1_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.084,
+        1.25
+      ],
+      "size": [
+        1.503,
+        1.077,
+        1.984
+      ],
+      "rot": [
+        -9.0,
+        0.0,
+        45
+      ],
+      "name": "hump_aft1_c"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.846,
+        -0.0
+      ],
+      "size": [
+        1.404,
+        0.558,
+        1.8
+      ],
+      "rot": [
+        -9.0,
+        0.0,
+        0.0
+      ],
+      "name": "hump_aft2_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.846,
+        -0.0
+      ],
+      "size": [
+        0.927,
+        0.845,
+        1.792
+      ],
+      "rot": [
+        -9.0,
+        0.0,
+        0.0
+      ],
+      "name": "hump_aft2_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.846,
+        -0.0
+      ],
+      "size": [
+        1.193,
+        0.718,
+        1.784
+      ],
+      "rot": [
+        -9.0,
+        0.0,
+        45
+      ],
+      "name": "hump_aft2_c"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.163,
+        8.75
+      ],
+      "size": [
+        1.664,
+        0.836,
+        1.1
+      ],
+      "rot": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "name": "hump_fwd_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.163,
+        8.75
+      ],
+      "size": [
+        1.098,
+        1.267,
+        1.092
+      ],
+      "rot": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "name": "hump_fwd_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.163,
+        8.75
+      ],
+      "size": [
+        1.414,
+        1.077,
+        1.084
+      ],
+      "rot": [
+        16.0,
+        0.0,
+        45
+      ],
+      "name": "hump_fwd_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        2.968
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_0"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        2.968
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_0"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        3.428
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_1"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        3.428
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_1"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        3.888
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_2"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        3.888
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_2"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        4.348
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_3"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        4.348
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_3"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        4.808
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_4"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        4.808
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_4"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        5.268
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_5"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        5.268
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_5"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        5.728
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_6"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        5.728
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_6"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        6.188
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_7"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        6.188
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_7"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        1.006,
+        3.453,
+        6.648
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_8"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -1.006,
+        3.453,
+        6.648
+      ],
+      "size": [
+        0.024,
+        0.18,
+        0.17
+      ],
+      "name": "uwin_8"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        0.0,
+        3.559,
+        8.236
+      ],
+      "size": [
+        1.456,
+        0.3,
+        0.32
+      ],
+      "rot": [
+        22,
+        0.0,
+        0.0
+      ],
+      "name": "ck_front"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.559,
+        8.266
+      ],
+      "size": [
+        0.06,
+        0.31,
+        0.34
+      ],
+      "rot": [
+        22,
+        0.0,
+        0.0
+      ],
+      "name": "ck_pillar"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        0.743,
+        3.559,
+        7.956
+      ],
+      "size": [
+        0.08,
+        0.28,
+        0.58
+      ],
+      "rot": [
+        0.0,
+        -20,
+        0.0
+      ],
+      "name": "ck_side"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_STAINED_GLASS",
+      "offset": [
+        -0.743,
+        3.559,
+        7.956
+      ],
+      "size": [
+        0.08,
+        0.28,
+        0.58
+      ],
+      "rot": [
+        0.0,
+        20,
+        -0.0
+      ],
+      "name": "ck_side"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.503,
+        -7.02
+      ],
+      "size": [
+        2.444,
+        1.603,
+        1.05
+      ],
+      "name": "t0_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.503,
+        -7.02
+      ],
+      "size": [
+        1.613,
+        2.429,
+        1.042
+      ],
+      "name": "t0_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.503,
+        -7.02
+      ],
+      "size": [
+        2.077,
+        2.064,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "t0_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.871,
+        -7.02
+      ],
+      "size": [
+        2.297,
+        0.673,
+        1.05
+      ],
+      "name": "tb0_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.871,
+        -7.02
+      ],
+      "size": [
+        1.516,
+        1.02,
+        1.042
+      ],
+      "name": "tb0_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        1.871,
+        -7.02
+      ],
+      "size": [
+        1.953,
+        0.867,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "tb0_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        1.234,
+        2.308,
+        -7.02
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts0"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -1.234,
+        2.308,
+        -7.02
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts0"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.595,
+        -7.734
+      ],
+      "size": [
+        2.184,
+        1.394,
+        1.05
+      ],
+      "name": "t1_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.595,
+        -7.734
+      ],
+      "size": [
+        1.441,
+        2.112,
+        1.042
+      ],
+      "name": "t1_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.595,
+        -7.734
+      ],
+      "size": [
+        1.856,
+        1.795,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "t1_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.046,
+        -7.734
+      ],
+      "size": [
+        2.053,
+        0.585,
+        1.05
+      ],
+      "name": "tb1_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.046,
+        -7.734
+      ],
+      "size": [
+        1.355,
+        0.887,
+        1.042
+      ],
+      "name": "tb1_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.046,
+        -7.734
+      ],
+      "size": [
+        1.745,
+        0.754,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "tb1_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        1.104,
+        2.426,
+        -7.734
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts1"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -1.104,
+        2.426,
+        -7.734
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts1"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.701,
+        -8.448
+      ],
+      "size": [
+        1.82,
+        1.15,
+        1.05
+      ],
+      "name": "t2_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.701,
+        -8.448
+      ],
+      "size": [
+        1.201,
+        1.742,
+        1.042
+      ],
+      "name": "t2_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.701,
+        -8.448
+      ],
+      "size": [
+        1.547,
+        1.481,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "t2_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.248,
+        -8.448
+      ],
+      "size": [
+        1.711,
+        0.483,
+        1.05
+      ],
+      "name": "tb2_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.248,
+        -8.448
+      ],
+      "size": [
+        1.129,
+        0.732,
+        1.042
+      ],
+      "name": "tb2_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.248,
+        -8.448
+      ],
+      "size": [
+        1.454,
+        0.622,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "tb2_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.922,
+        2.561,
+        -8.448
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts2"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.922,
+        2.561,
+        -8.448
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts2"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.806,
+        -9.162
+      ],
+      "size": [
+        1.404,
+        0.871,
+        1.05
+      ],
+      "name": "t3_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.806,
+        -9.162
+      ],
+      "size": [
+        0.927,
+        1.32,
+        1.042
+      ],
+      "name": "t3_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.806,
+        -9.162
+      ],
+      "size": [
+        1.193,
+        1.122,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "t3_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.463,
+        -9.162
+      ],
+      "size": [
+        1.32,
+        0.366,
+        1.05
+      ],
+      "name": "tb3_a"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.463,
+        -9.162
+      ],
+      "size": [
+        0.871,
+        0.554,
+        1.042
+      ],
+      "name": "tb3_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.0,
+        2.463,
+        -9.162
+      ],
+      "size": [
+        1.122,
+        0.471,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "tb3_c"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.714,
+        2.701,
+        -9.162
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts3"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.714,
+        2.701,
+        -9.162
+      ],
+      "size": [
+        0.024,
+        0.16,
+        1.1
+      ],
+      "name": "ts3"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.899,
+        -9.876
+      ],
+      "size": [
+        0.988,
+        0.592,
+        1.05
+      ],
+      "name": "t4_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.899,
+        -9.876
+      ],
+      "size": [
+        0.652,
+        0.898,
+        1.042
+      ],
+      "name": "t4_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        2.899,
+        -9.876
+      ],
+      "size": [
+        0.84,
+        0.763,
+        1.034
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "t4_c"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        0.0,
+        2.965,
+        -10.506
+      ],
+      "size": [
+        0.52,
+        0.314,
+        0.84
+      ],
+      "name": "t5_a"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        0.0,
+        2.965,
+        -10.506
+      ],
+      "size": [
+        0.343,
+        0.475,
+        0.832
+      ],
+      "name": "t5_b"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        0.0,
+        2.965,
+        -10.506
+      ],
+      "size": [
+        0.442,
+        0.404,
+        0.824
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "t5_c"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.87,
+        -2.6
+      ],
+      "size": [
+        0.54,
+        0.2,
+        1.05
+      ],
+      "name": "satcom_0"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        0.0,
+        3.96,
+        -2.6
+      ],
+      "size": [
+        0.38,
+        0.08,
+        0.72
+      ],
+      "name": "satcom_t_0"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.87,
+        -0.6
+      ],
+      "size": [
+        0.54,
+        0.2,
+        1.05
+      ],
+      "name": "satcom_1"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        0.0,
+        3.96,
+        -0.6
+      ],
+      "size": [
+        0.38,
+        0.08,
+        0.72
+      ],
+      "name": "satcom_t_1"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.87,
+        1.4
+      ],
+      "size": [
+        0.54,
+        0.2,
+        1.05
+      ],
+      "name": "satcom_2"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        0.0,
+        3.96,
+        1.4
+      ],
+      "size": [
+        0.38,
+        0.08,
+        0.72
+      ],
+      "name": "satcom_t_2"
+    },
+    {
+      "group": "BODY",
+      "material": "YELLOW_CONCRETE",
+      "offset": [
+        1.326,
+        1.896,
+        6.0
+      ],
+      "size": [
+        0.02,
+        0.28,
+        0.28
+      ],
+      "name": "pres_seal_ring"
+    },
+    {
+      "group": "BODY",
+      "material": "YELLOW_CONCRETE",
+      "offset": [
+        -1.326,
+        1.896,
+        6.0
+      ],
+      "size": [
+        0.02,
+        0.28,
+        0.28
+      ],
+      "name": "pres_seal_ring"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        1.334,
+        1.896,
+        6.0
+      ],
+      "size": [
+        0.016,
+        0.16,
+        0.16
+      ],
+      "name": "pres_seal_in"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -1.334,
+        1.896,
+        6.0
+      ],
+      "size": [
+        0.016,
+        0.16,
+        0.16
+      ],
+      "name": "pres_seal_in"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        1.112,
+        2.5,
+        -7.7
+      ],
+      "size": [
+        0.02,
+        0.22,
+        0.48
+      ],
+      "name": "usaf_aft_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        -1.112,
+        2.5,
+        -7.7
+      ],
+      "size": [
+        0.02,
+        0.22,
+        0.48
+      ],
+      "name": "usaf_aft_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        1.12,
+        2.5,
+        -7.7
+      ],
+      "size": [
+        0.016,
+        0.12,
+        0.42
+      ],
+      "name": "usaf_aft_w"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -1.12,
+        2.5,
+        -7.7
+      ],
+      "size": [
+        0.016,
+        0.12,
+        0.42
+      ],
+      "name": "usaf_aft_w"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        1.126,
+        2.5,
+        -7.7
+      ],
+      "size": [
+        0.014,
+        0.05,
+        0.36
+      ],
+      "name": "usaf_aft_r"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -1.126,
+        2.5,
+        -7.7
+      ],
+      "size": [
+        0.014,
+        0.05,
+        0.36
+      ],
+      "name": "usaf_aft_r"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.0,
+        3.85,
+        0.5
+      ],
+      "size": [
+        0.12,
+        0.1,
+        0.14
+      ],
+      "name": "beacon_top"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.0,
+        1.07,
+        -0.5
+      ],
+      "size": [
+        0.12,
+        0.1,
+        0.14
+      ],
+      "name": "beacon_bot"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.93,
+        -2.0
+      ],
+      "size": [
+        0.05,
+        0.28,
+        0.26
+      ],
+      "rot": [
+        20,
+        0.0,
+        0.0
+      ],
+      "name": "ant_vhf"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        5.575,
+        2.302,
+        0.02
+      ],
+      "size": [
+        11.255,
+        0.18,
+        0.34
+      ],
+      "rot": [
+        0.0,
+        30.7,
+        5.0
+      ],
+      "name": "wing_le"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -5.575,
+        2.302,
+        0.02
+      ],
+      "size": [
+        11.255,
+        0.18,
+        0.34
+      ],
+      "rot": [
+        0.0,
+        -30.7,
+        -5.0
+      ],
+      "name": "wing_le"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        5.575,
+        2.302,
+        -1.025
+      ],
+      "size": [
+        10.702,
+        0.22,
+        1.104
+      ],
+      "rot": [
+        0.0,
+        25.24,
+        5.0
+      ],
+      "name": "wing_box"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -5.575,
+        2.302,
+        -1.025
+      ],
+      "size": [
+        10.702,
+        0.22,
+        1.104
+      ],
+      "rot": [
+        0.0,
+        -25.24,
+        -5.0
+      ],
+      "name": "wing_box"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        3.404,
+        2.112,
+        -1.051
+      ],
+      "size": [
+        5.674,
+        0.23,
+        1.704
+      ],
+      "rot": [
+        0.0,
+        20.2,
+        5.0
+      ],
+      "name": "wing_in1"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -3.404,
+        2.112,
+        -1.051
+      ],
+      "size": [
+        5.674,
+        0.23,
+        1.704
+      ],
+      "rot": [
+        0.0,
+        -20.2,
+        -5.0
+      ],
+      "name": "wing_in1"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        2.294,
+        2.015,
+        -0.643
+      ],
+      "size": [
+        3.301,
+        0.24,
+        1.988
+      ],
+      "rot": [
+        0.0,
+        20.2,
+        5.0
+      ],
+      "name": "wing_in2"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -2.294,
+        2.015,
+        -0.643
+      ],
+      "size": [
+        3.301,
+        0.24,
+        1.988
+      ],
+      "rot": [
+        0.0,
+        -20.2,
+        -5.0
+      ],
+      "name": "wing_in2"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        5.575,
+        2.272,
+        -2.05
+      ],
+      "size": [
+        10.256,
+        0.14,
+        0.34
+      ],
+      "rot": [
+        0.0,
+        19.25,
+        5.0
+      ],
+      "name": "wing_te"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -5.575,
+        2.272,
+        -2.05
+      ],
+      "size": [
+        10.256,
+        0.14,
+        0.34
+      ],
+      "rot": [
+        0.0,
+        -19.25,
+        -5.0
+      ],
+      "name": "wing_te"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        3.452,
+        1.976,
+        -1.313
+      ],
+      "size": [
+        0.15,
+        0.16,
+        1.037
+      ],
+      "name": "canoe_0"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -3.452,
+        1.976,
+        -1.313
+      ],
+      "size": [
+        0.15,
+        0.16,
+        1.037
+      ],
+      "name": "canoe_0"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        5.768,
+        2.179,
+        -2.117
+      ],
+      "size": [
+        0.15,
+        0.16,
+        0.941
+      ],
+      "name": "canoe_1"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -5.768,
+        2.179,
+        -2.117
+      ],
+      "size": [
+        0.15,
+        0.16,
+        0.941
+      ],
+      "name": "canoe_1"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        7.891,
+        2.365,
+        -2.854
+      ],
+      "size": [
+        0.15,
+        0.16,
+        0.852
+      ],
+      "name": "canoe_2"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -7.891,
+        2.365,
+        -2.854
+      ],
+      "size": [
+        0.15,
+        0.16,
+        0.852
+      ],
+      "name": "canoe_2"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        10.61,
+        3.104,
+        -3.48
+      ],
+      "size": [
+        0.12,
+        0.9,
+        0.92
+      ],
+      "rot": [
+        18,
+        0.0,
+        -20
+      ],
+      "name": "winglet"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -10.61,
+        3.104,
+        -3.48
+      ],
+      "size": [
+        0.12,
+        0.9,
+        0.92
+      ],
+      "rot": [
+        18,
+        -0.0,
+        20
+      ],
+      "name": "winglet"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        7.023,
+        2.559,
+        -1.708
+      ],
+      "size": [
+        0.95,
+        0.03,
+        0.54
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "name": "w_rnd_b"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        -7.023,
+        2.559,
+        -1.708
+      ],
+      "size": [
+        0.95,
+        0.03,
+        0.54
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -5.0
+      ],
+      "name": "w_rnd_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        7.023,
+        2.571,
+        -1.708
+      ],
+      "size": [
+        0.8,
+        0.025,
+        0.24
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "name": "w_rnd_w"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -7.023,
+        2.571,
+        -1.708
+      ],
+      "size": [
+        0.8,
+        0.025,
+        0.24
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -5.0
+      ],
+      "name": "w_rnd_w"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        7.023,
+        2.579,
+        -1.708
+      ],
+      "size": [
+        0.72,
+        0.02,
+        0.08
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "name": "w_rnd_r"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -7.023,
+        2.579,
+        -1.708
+      ],
+      "size": [
+        0.72,
+        0.02,
+        0.08
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -5.0
+      ],
+      "name": "w_rnd_r"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        10.45,
+        2.724,
+        -3.12
+      ],
+      "size": [
+        0.14,
+        0.13,
+        0.22
+      ],
+      "name": "nav_l"
+    },
+    {
+      "group": "BODY",
+      "material": "LIME_CONCRETE",
+      "offset": [
+        -10.45,
+        2.724,
+        -3.12
+      ],
+      "size": [
+        0.14,
+        0.13,
+        0.22
+      ],
+      "name": "nav_r"
+    },
+    {
+      "group": "BODY",
+      "material": "SEA_LANTERN",
+      "offset": [
+        10.45,
+        2.724,
+        -3.44
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.14
+      ],
+      "name": "strobe"
+    },
+    {
+      "group": "BODY",
+      "material": "SEA_LANTERN",
+      "offset": [
+        -10.45,
+        2.724,
+        -3.44
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.14
+      ],
+      "name": "strobe"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.231,
+        -8.546
+      ],
+      "size": [
+        0.24,
+        0.662,
+        3.011
+      ],
+      "name": "fin_0"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        3.794,
+        -8.839
+      ],
+      "size": [
+        0.24,
+        0.662,
+        2.833
+      ],
+      "name": "fin_1"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        4.356,
+        -9.131
+      ],
+      "size": [
+        0.24,
+        0.662,
+        2.654
+      ],
+      "name": "fin_2"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        4.919,
+        -9.424
+      ],
+      "size": [
+        0.24,
+        0.662,
+        2.476
+      ],
+      "name": "fin_3"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        5.481,
+        -9.716
+      ],
+      "size": [
+        0.24,
+        0.662,
+        2.298
+      ],
+      "name": "fin_4"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        6.044,
+        -10.009
+      ],
+      "size": [
+        0.24,
+        0.662,
+        2.12
+      ],
+      "name": "fin_5"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        6.606,
+        -10.301
+      ],
+      "size": [
+        0.24,
+        0.662,
+        1.941
+      ],
+      "name": "fin_6"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.0,
+        7.169,
+        -10.594
+      ],
+      "size": [
+        0.24,
+        0.662,
+        1.763
+      ],
+      "name": "fin_7"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        0.0,
+        5.2,
+        -8.424
+      ],
+      "size": [
+        0.25,
+        5.422,
+        0.2
+      ],
+      "rot": [
+        -33.91,
+        0.0,
+        0.0
+      ],
+      "name": "fin_le"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.136,
+        5.603,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s0"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.136,
+        5.603,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s0"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.136,
+        5.469,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s1"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.136,
+        5.469,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s1"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.136,
+        5.334,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s2"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.136,
+        5.334,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s2"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.136,
+        5.2,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s3"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.136,
+        5.2,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s3"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.136,
+        5.066,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s4"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.136,
+        5.066,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s4"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.136,
+        4.931,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s5"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.136,
+        4.931,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s5"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        0.136,
+        4.797,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s6"
+    },
+    {
+      "group": "BODY",
+      "material": "RED_CONCRETE",
+      "offset": [
+        -0.136,
+        4.797,
+        -9.57
+      ],
+      "size": [
+        0.02,
+        0.142,
+        1.52
+      ],
+      "name": "usf_s6"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        0.144,
+        5.401,
+        -9.144
+      ],
+      "size": [
+        0.018,
+        0.547,
+        0.669
+      ],
+      "name": "usf_canton"
+    },
+    {
+      "group": "BODY",
+      "material": "BLUE_CONCRETE",
+      "offset": [
+        -0.144,
+        5.401,
+        -9.144
+      ],
+      "size": [
+        0.018,
+        0.547,
+        0.669
+      ],
+      "name": "usf_canton"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.152,
+        5.273,
+        -9.332
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.152,
+        5.273,
+        -9.332
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.152,
+        5.53,
+        -9.332
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.152,
+        5.53,
+        -9.332
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.152,
+        5.273,
+        -9.144
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.152,
+        5.273,
+        -9.144
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.152,
+        5.53,
+        -9.144
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.152,
+        5.53,
+        -9.144
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.152,
+        5.273,
+        -8.957
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.152,
+        5.273,
+        -8.957
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.152,
+        5.53,
+        -8.957
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.152,
+        5.53,
+        -8.957
+      ],
+      "size": [
+        0.012,
+        0.07,
+        0.07
+      ],
+      "name": "usf_star"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        2.075,
+        3.07,
+        -9.275
+      ],
+      "size": [
+        3.991,
+        0.14,
+        1.05
+      ],
+      "rot": [
+        0.0,
+        15.26,
+        4.0
+      ],
+      "name": "stab_main"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -2.075,
+        3.07,
+        -9.275
+      ],
+      "size": [
+        3.991,
+        0.14,
+        1.05
+      ],
+      "rot": [
+        0.0,
+        -15.26,
+        -4.0
+      ],
+      "name": "stab_main"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        2.075,
+        3.07,
+        -8.795
+      ],
+      "size": [
+        3.991,
+        0.12,
+        0.22
+      ],
+      "rot": [
+        0.0,
+        15.26,
+        4.0
+      ],
+      "name": "stab_le"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -2.075,
+        3.07,
+        -8.795
+      ],
+      "size": [
+        3.991,
+        0.12,
+        0.22
+      ],
+      "rot": [
+        0.0,
+        -15.26,
+        -4.0
+      ],
+      "name": "stab_le"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        1.05
+      ],
+      "size": [
+        0.94,
+        0.62,
+        2.55
+      ],
+      "name": "af1_in_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        1.05
+      ],
+      "size": [
+        0.94,
+        0.62,
+        2.55
+      ],
+      "name": "af1_in_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        1.05
+      ],
+      "size": [
+        0.62,
+        0.94,
+        2.542
+      ],
+      "name": "af1_in_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        1.05
+      ],
+      "size": [
+        0.62,
+        0.94,
+        2.542
+      ],
+      "name": "af1_in_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        1.05
+      ],
+      "size": [
+        0.799,
+        0.799,
+        2.534
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_in_c"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        1.05
+      ],
+      "size": [
+        0.799,
+        0.799,
+        2.534
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_in_c"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        3.45,
+        1.48,
+        2.274
+      ],
+      "size": [
+        0.968,
+        0.639,
+        0.18
+      ],
+      "name": "af1_in_lip_a"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -3.45,
+        1.48,
+        2.274
+      ],
+      "size": [
+        0.968,
+        0.639,
+        0.18
+      ],
+      "name": "af1_in_lip_a"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        3.45,
+        1.48,
+        2.274
+      ],
+      "size": [
+        0.639,
+        0.968,
+        0.172
+      ],
+      "name": "af1_in_lip_b"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -3.45,
+        1.48,
+        2.274
+      ],
+      "size": [
+        0.639,
+        0.968,
+        0.172
+      ],
+      "name": "af1_in_lip_b"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        3.45,
+        1.48,
+        2.274
+      ],
+      "size": [
+        0.823,
+        0.823,
+        0.164
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_in_lip_c"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -3.45,
+        1.48,
+        2.274
+      ],
+      "size": [
+        0.823,
+        0.823,
+        0.164
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_in_lip_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        2.172
+      ],
+      "size": [
+        0.733,
+        0.733,
+        0.08
+      ],
+      "name": "af1_in_fan"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        2.172
+      ],
+      "size": [
+        0.733,
+        0.733,
+        0.08
+      ],
+      "name": "af1_in_fan"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        2.325
+      ],
+      "size": [
+        0.207,
+        0.207,
+        0.18
+      ],
+      "name": "af1_in_spin"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        2.325
+      ],
+      "size": [
+        0.207,
+        0.207,
+        0.18
+      ],
+      "name": "af1_in_spin"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        3.45,
+        1.48,
+        -0.225
+      ],
+      "size": [
+        0.677,
+        0.447,
+        0.36
+      ],
+      "name": "af1_in_noz_a"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        -3.45,
+        1.48,
+        -0.225
+      ],
+      "size": [
+        0.677,
+        0.447,
+        0.36
+      ],
+      "name": "af1_in_noz_a"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        3.45,
+        1.48,
+        -0.225
+      ],
+      "size": [
+        0.447,
+        0.677,
+        0.352
+      ],
+      "name": "af1_in_noz_b"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        -3.45,
+        1.48,
+        -0.225
+      ],
+      "size": [
+        0.447,
+        0.677,
+        0.352
+      ],
+      "name": "af1_in_noz_b"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        3.45,
+        1.48,
+        -0.225
+      ],
+      "size": [
+        0.575,
+        0.575,
+        0.344
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_in_noz_c"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        -3.45,
+        1.48,
+        -0.225
+      ],
+      "size": [
+        0.575,
+        0.575,
+        0.344
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_in_noz_c"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        -0.531
+      ],
+      "size": [
+        0.414,
+        0.273,
+        0.26
+      ],
+      "name": "af1_in_core_a"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        -0.531
+      ],
+      "size": [
+        0.414,
+        0.273,
+        0.26
+      ],
+      "name": "af1_in_core_a"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        -0.531
+      ],
+      "size": [
+        0.273,
+        0.414,
+        0.252
+      ],
+      "name": "af1_in_core_b"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        -0.531
+      ],
+      "size": [
+        0.273,
+        0.414,
+        0.252
+      ],
+      "name": "af1_in_core_b"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        3.45,
+        1.48,
+        -0.531
+      ],
+      "size": [
+        0.352,
+        0.352,
+        0.244
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_in_core_c"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        -3.45,
+        1.48,
+        -0.531
+      ],
+      "size": [
+        0.352,
+        0.352,
+        0.244
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_in_core_c"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        3.45,
+        1.76,
+        1.2
+      ],
+      "size": [
+        0.2,
+        0.68,
+        2.091
+      ],
+      "name": "af1_in_pyl"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -3.45,
+        1.76,
+        1.2
+      ],
+      "size": [
+        0.2,
+        0.68,
+        2.091
+      ],
+      "name": "af1_in_pyl"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        -0.55
+      ],
+      "size": [
+        0.9,
+        0.594,
+        2.45
+      ],
+      "name": "af1_out_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        -0.55
+      ],
+      "size": [
+        0.9,
+        0.594,
+        2.45
+      ],
+      "name": "af1_out_a"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        -0.55
+      ],
+      "size": [
+        0.594,
+        0.9,
+        2.442
+      ],
+      "name": "af1_out_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        -0.55
+      ],
+      "size": [
+        0.594,
+        0.9,
+        2.442
+      ],
+      "name": "af1_out_b"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        -0.55
+      ],
+      "size": [
+        0.765,
+        0.765,
+        2.434
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_out_c"
+    },
+    {
+      "group": "BODY",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        -0.55
+      ],
+      "size": [
+        0.765,
+        0.765,
+        2.434
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_out_c"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        6.35,
+        1.76,
+        0.626
+      ],
+      "size": [
+        0.927,
+        0.612,
+        0.18
+      ],
+      "name": "af1_out_lip_a"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -6.35,
+        1.76,
+        0.626
+      ],
+      "size": [
+        0.927,
+        0.612,
+        0.18
+      ],
+      "name": "af1_out_lip_a"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        6.35,
+        1.76,
+        0.626
+      ],
+      "size": [
+        0.612,
+        0.927,
+        0.172
+      ],
+      "name": "af1_out_lip_b"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -6.35,
+        1.76,
+        0.626
+      ],
+      "size": [
+        0.612,
+        0.927,
+        0.172
+      ],
+      "name": "af1_out_lip_b"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        6.35,
+        1.76,
+        0.626
+      ],
+      "size": [
+        0.788,
+        0.788,
+        0.164
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_out_lip_c"
+    },
+    {
+      "group": "BODY",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -6.35,
+        1.76,
+        0.626
+      ],
+      "size": [
+        0.788,
+        0.788,
+        0.164
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_out_lip_c"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        0.528
+      ],
+      "size": [
+        0.702,
+        0.702,
+        0.08
+      ],
+      "name": "af1_out_fan"
+    },
+    {
+      "group": "BODY",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        0.528
+      ],
+      "size": [
+        0.702,
+        0.702,
+        0.08
+      ],
+      "name": "af1_out_fan"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        0.675
+      ],
+      "size": [
+        0.198,
+        0.198,
+        0.18
+      ],
+      "name": "af1_out_spin"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        0.675
+      ],
+      "size": [
+        0.198,
+        0.198,
+        0.18
+      ],
+      "name": "af1_out_spin"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        6.35,
+        1.76,
+        -1.775
+      ],
+      "size": [
+        0.648,
+        0.428,
+        0.36
+      ],
+      "name": "af1_out_noz_a"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        -6.35,
+        1.76,
+        -1.775
+      ],
+      "size": [
+        0.648,
+        0.428,
+        0.36
+      ],
+      "name": "af1_out_noz_a"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        6.35,
+        1.76,
+        -1.775
+      ],
+      "size": [
+        0.428,
+        0.648,
+        0.352
+      ],
+      "name": "af1_out_noz_b"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        -6.35,
+        1.76,
+        -1.775
+      ],
+      "size": [
+        0.428,
+        0.648,
+        0.352
+      ],
+      "name": "af1_out_noz_b"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        6.35,
+        1.76,
+        -1.775
+      ],
+      "size": [
+        0.551,
+        0.551,
+        0.344
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_out_noz_c"
+    },
+    {
+      "group": "BODY",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        -6.35,
+        1.76,
+        -1.775
+      ],
+      "size": [
+        0.551,
+        0.551,
+        0.344
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_out_noz_c"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        -2.069
+      ],
+      "size": [
+        0.396,
+        0.261,
+        0.26
+      ],
+      "name": "af1_out_core_a"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        -2.069
+      ],
+      "size": [
+        0.396,
+        0.261,
+        0.26
+      ],
+      "name": "af1_out_core_a"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        -2.069
+      ],
+      "size": [
+        0.261,
+        0.396,
+        0.252
+      ],
+      "name": "af1_out_core_b"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        -2.069
+      ],
+      "size": [
+        0.261,
+        0.396,
+        0.252
+      ],
+      "name": "af1_out_core_b"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        6.35,
+        1.76,
+        -2.069
+      ],
+      "size": [
+        0.337,
+        0.337,
+        0.244
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        45
+      ],
+      "name": "af1_out_core_c"
+    },
+    {
+      "group": "BODY",
+      "material": "GRAY_CONCRETE",
+      "offset": [
+        -6.35,
+        1.76,
+        -2.069
+      ],
+      "size": [
+        0.337,
+        0.337,
+        0.244
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -45
+      ],
+      "name": "af1_out_core_c"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        6.35,
+        2.02,
+        -0.4
+      ],
+      "size": [
+        0.2,
+        0.64,
+        2.009
+      ],
+      "name": "af1_out_pyl"
+    },
+    {
+      "group": "BODY",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -6.35,
+        2.02,
+        -0.4
+      ],
+      "size": [
+        0.2,
+        0.64,
+        2.009
+      ],
+      "name": "af1_out_pyl"
+    },
+    {
+      "group": "GEAR",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        0.0,
+        1.14,
+        7.6
+      ],
+      "size": [
+        0.15,
+        1.8,
+        0.15
+      ],
+      "name": "gn_strut"
+    },
+    {
+      "group": "GEAR",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        0.18,
+        1.17,
+        7.6
+      ],
+      "size": [
+        0.04,
+        1.08,
+        0.38
+      ],
+      "name": "gn_door_l"
+    },
+    {
+      "group": "GEAR",
+      "material": "WHITE_CONCRETE",
+      "offset": [
+        -0.18,
+        1.17,
+        7.6
+      ],
+      "size": [
+        0.04,
+        1.08,
+        0.38
+      ],
+      "name": "gn_door_r"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        0.16,
+        0.24,
+        7.6
+      ],
+      "size": [
+        0.13,
+        0.44,
+        0.44
+      ],
+      "name": "gn_wl"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        -0.16,
+        0.24,
+        7.6
+      ],
+      "size": [
+        0.13,
+        0.44,
+        0.44
+      ],
+      "name": "gn_wr"
+    },
+    {
+      "group": "GEAR",
+      "material": "IRON_BLOCK",
+      "offset": [
+        0.23,
+        0.24,
+        7.6
+      ],
+      "size": [
+        0.03,
+        0.2,
+        0.2
+      ],
+      "name": "gn_hl"
+    },
+    {
+      "group": "GEAR",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -0.23,
+        0.24,
+        7.6
+      ],
+      "size": [
+        0.03,
+        0.2,
+        0.2
+      ],
+      "name": "gn_hr"
+    },
+    {
+      "group": "GEAR",
+      "material": "SEA_LANTERN",
+      "offset": [
+        0.0,
+        0.52,
+        7.73
+      ],
+      "size": [
+        0.14,
+        0.14,
+        0.08
+      ],
+      "name": "gn_light"
+    },
+    {
+      "group": "GEAR",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        2.55,
+        1.18,
+        -0.3
+      ],
+      "size": [
+        0.19,
+        1.8,
+        0.19
+      ],
+      "name": "gm_strut"
+    },
+    {
+      "group": "GEAR",
+      "material": "LIGHT_GRAY_CONCRETE",
+      "offset": [
+        -2.55,
+        1.18,
+        -0.3
+      ],
+      "size": [
+        0.19,
+        1.8,
+        0.19
+      ],
+      "name": "gm_strut"
+    },
+    {
+      "group": "GEAR",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        2.55,
+        0.28,
+        -0.3
+      ],
+      "size": [
+        0.48,
+        0.12,
+        0.64
+      ],
+      "name": "gm_bogie"
+    },
+    {
+      "group": "GEAR",
+      "material": "POLISHED_DEEPSLATE",
+      "offset": [
+        -2.55,
+        0.28,
+        -0.3
+      ],
+      "size": [
+        0.48,
+        0.12,
+        0.64
+      ],
+      "name": "gm_bogie"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        2.77,
+        0.28,
+        -0.06
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w1"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        -2.77,
+        0.28,
+        -0.06
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w1"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        2.33,
+        0.28,
+        -0.06
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w2"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        -2.33,
+        0.28,
+        -0.06
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w2"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        2.77,
+        0.28,
+        -0.56
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w3"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        -2.77,
+        0.28,
+        -0.56
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w3"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        2.33,
+        0.28,
+        -0.56
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w4"
+    },
+    {
+      "group": "GEAR",
+      "material": "BLACK_CONCRETE",
+      "offset": [
+        -2.33,
+        0.28,
+        -0.56
+      ],
+      "size": [
+        0.15,
+        0.52,
+        0.52
+      ],
+      "name": "gm_w4"
+    },
+    {
+      "group": "GEAR",
+      "material": "IRON_BLOCK",
+      "offset": [
+        2.85,
+        0.28,
+        -0.06
+      ],
+      "size": [
+        0.03,
+        0.22,
+        0.22
+      ],
+      "name": "gm_h1"
+    },
+    {
+      "group": "GEAR",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -2.85,
+        0.28,
+        -0.06
+      ],
+      "size": [
+        0.03,
+        0.22,
+        0.22
+      ],
+      "name": "gm_h1"
+    },
+    {
+      "group": "GEAR",
+      "material": "IRON_BLOCK",
+      "offset": [
+        2.85,
+        0.28,
+        -0.56
+      ],
+      "size": [
+        0.03,
+        0.22,
+        0.22
+      ],
+      "name": "gm_h2"
+    },
+    {
+      "group": "GEAR",
+      "material": "IRON_BLOCK",
+      "offset": [
+        -2.85,
+        0.28,
+        -0.56
+      ],
+      "size": [
+        0.03,
+        0.22,
+        0.22
+      ],
+      "name": "gm_h2"
+    }
+  ]
+}

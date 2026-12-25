@@ -1,0 +1,100 @@
+# Характеристики самолётов CivilAviation1985 v2.0 (7 моделей: СССР, США + Air Force One)
+# После правок выполните /plane reload
+planes:
+  airforce_one:
+    display-name: "Air Force One (VC-25B)"
+    faction: "США • Борт №1"
+    description: "Президентский Boeing 747-8i с флагом США на киле, тёмно-синим низом, красной полосой и 3 куполами связи"
+    engine-type: "jet"
+    cruise-speed: 1.24
+    takeoff-speed: 0.48
+    accel: 0.016
+    turn-rate: 1.6
+    pitch-rate: 1.5
+    max-hp: 400
+    max-fuel: 100
+    fuel-burn-per-tick: 0.012
+
+  tu154:
+    display-name: "Ту-154М"
+    faction: "СССР (Аэрофлот)"
+    description: "Легендарный советский среднемагистральный лайнер с 3 двигателями в хвосте и T-хвостом"
+    engine-type: "jet"
+    cruise-speed: 1.05
+    takeoff-speed: 0.42
+    accel: 0.016
+    turn-rate: 2.2
+    pitch-rate: 1.8
+    max-hp: 240
+    max-fuel: 100
+    fuel-burn-per-tick: 0.010
+
+  il62:
+    display-name: "Ил-62М"
+    faction: "СССР (Аэрофлот)"
+    description: "Флагманский дальнемагистральный лайнер СССР с 4 сдвоенными двигателями в хвосте"
+    engine-type: "jet"
+    cruise-speed: 1.12
+    takeoff-speed: 0.46
+    accel: 0.015
+    turn-rate: 1.8
+    pitch-rate: 1.6
+    max-hp: 280
+    max-fuel: 100
+    fuel-burn-per-tick: 0.011
+
+  an24:
+    display-name: "Ан-24РВ"
+    faction: "СССР (Аэрофлот)"
+    description: "Региональный турбовинтовой высокоплан с вращающимися пропеллерами и коротким взлётом"
+    engine-type: "prop"
+    cruise-speed: 0.78
+    takeoff-speed: 0.28
+    accel: 0.019
+    turn-rate: 3.1
+    pitch-rate: 2.3
+    max-hp: 180
+    max-fuel: 100
+    fuel-burn-per-tick: 0.007
+
+  b737:
+    display-name: "Boeing 737-200"
+    faction: "США (Pan Am)"
+    description: "Надёжный американский среднемагистральный реактивный лайнер Pan Am"
+    engine-type: "jet"
+    cruise-speed: 1.02
+    takeoff-speed: 0.40
+    accel: 0.017
+    turn-rate: 2.5
+    pitch-rate: 2.0
+    max-hp: 230
+    max-fuel: 100
+    fuel-burn-per-tick: 0.009
+
+  b747:
+    display-name: "Boeing 747-200"
+    faction: "США (Pan Am)"
+    description: "Широкофюзеляжный двухпалубный лайнер «Джамбо Джет» с 4 турбинами и винглетами"
+    engine-type: "jet"
+    cruise-speed: 1.18
+    takeoff-speed: 0.50
+    accel: 0.014
+    turn-rate: 1.5
+    pitch-rate: 1.4
+    max-hp: 340
+    max-fuel: 100
+    fuel-burn-per-tick: 0.014
+
+  dc10:
+    display-name: "McDonnell Douglas DC-10"
+    faction: "США (American)"
+    description: "Трёхдвигательный лайнер в полированном алюминии с 3-м двигателем в киле"
+    engine-type: "jet"
+    cruise-speed: 1.14
+    takeoff-speed: 0.46
+    accel: 0.015
+    turn-rate: 1.9
+    pitch-rate: 1.6
+    max-hp: 300
+    max-fuel: 100
+    fuel-burn-per-tick: 0.012

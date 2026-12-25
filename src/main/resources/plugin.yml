@@ -1,0 +1,17 @@
+name: CivilAviation1985
+version: 2.0.0
+main: ru.civilaviation.CivilAviationPlugin
+api-version: '26.1.2'
+description: Гражданские лайнеры СССР и США + Air Force One (VC-25B) с гладкими 3D-моделями на BlockDisplay
+commands:
+  plane:
+    aliases: [air, aircraft]
+    description: Управление гражданской авиацией и Бортом №1
+    usage: /plane help
+permissions:
+  civilaviation.admin:
+    description: Спавн, выдача, удаление и перезагрузка самолётов
+    default: op
+  civilaviation.use:
+    description: Посадка, перелёты и управление самолётами
+    default: true

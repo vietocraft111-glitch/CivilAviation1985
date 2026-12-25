@@ -1,0 +1,23 @@
+# Основные настройки CivilAviation1985
+settings:
+  # Максимальное количество самолётов на сервере
+  max-planes-total: 20
+  # Автосохранение позиций и состояния самолётов (секунд)
+  autosave-seconds: 60
+  # Дальность отрисовки 3D-модели (3.0 = ~192 блока, чтобы лайнер было видно издалека!)
+  view-range: 3.0
+  # Расход авиатоплива (true — заправка углём/блоком угля/ведром лавы, false — бесконечное топливо)
+  use-fuel: true
+  fuel-amount-coal: 15
+  fuel-amount-coal-block: 50
+  fuel-amount-lava: 100
+  # Звуки турбин, винтов, шасси и касания ВПП
+  engine-sounds: true
+  # Инверсионный след на большой высоте (Y > contrail-altitude)
+  contrail-altitude: 115
+  # Максимальная высота полёта
+  max-altitude: 290
+  # Безопасный парашют (Slow Falling) при выходе игрока в воздухе
+  parachute-on-midair-exit: true
+  # Урон от падения/жёсткого столкновения самолёта со стеной
+  crash-damage: true
